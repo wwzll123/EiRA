@@ -1,6 +1,6 @@
 # 🔥 Biomolecule-binding motif scaffolding with a specialized multimodal protein language model
 
-![EiRA](Figure1.png)
+![EiRA](main.png)
 
 
 # 🌍 Pre-requisite:
